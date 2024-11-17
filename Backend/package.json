@@ -4,8 +4,8 @@
   "main": "app.js",
   "type": "module",
   "scripts": {
-    "start": "node app.js",
-    "dev": "npx nodemon app.js"
+    "start": "node init && node app.js",
+    "dev": "node init && npx nodemon app.js"
   },
   "repository": {
     "type": "git",
